@@ -111,13 +111,6 @@
 
   <hr class="rule">
 
-  <section id="core" class="chapter">
-    <div class="chapter-head">
-      <div class="chapter-index muted">§ 02</div>
-      <h2>Core Testing Methods</h2>
-      <p class="chapter-sub">The everyday layers: unit, integration, system, and acceptance.</p>
-    </div>
-
     <div class="chapter-body">
 
       <article class="entries">
@@ -127,9 +120,17 @@
           <div class="entry-num">2.1</div>
 
           <div class="entry-content">
-            <h3>Heading 2.1</h3>
-            <p>Here's where we'd cover the first core method. Replace with the real content when ready.</p>
-          </div>
+
+            <h3>White-Box and Black-Box Testing</h3>
+
+            <p>White-box testing, also known as structural or clear-box testing, focuses on the internal logic, structure, and code of an application. This method requires testers to have knowledge of the underlying codebase to design test cases that validate logic, ensure code quality, and detect vulnerabilities. White-box testing is particularly effective for identifying logic errors and ensuring structural integrity within the software (Leloudas, 2025).
+
+            </p><br>
+
+            <p>Black-box testing, in contrast, evaluates the external functionality of an application without examining its internal code. Testers focus on inputs and expected outputs to verify that the system behaves according to specifications. Common black-box techniques include equivalence partitioning, boundary value analysis, decision table testing, state transition testing, and exploratory testing. This approach complements white-box testing by validating user-facing functionality and system behavior (Leloudas, 2025; Megawati et al., 2023).</p>
+
+        </div>
+
         </div>
 
         <div class="entry">
@@ -137,9 +138,15 @@
           <div class="entry-num">2.2</div>
 
           <div class="entry-content">
-            <h3>Heading 2.2</h3>
-            <p>Here's where we'd cover the second method and how it relates to the first.</p>
-          </div>
+
+            <h3>Functional and Non-Functional Testing</h3>
+
+            <p>Functional testing assesses whether a system operates in accordance with specified requirements. It includes multiple levels of testing, such as unit, integration, system, and acceptance testing, each contributing to the validation of system functionality. Functional testing plays a key role in ensuring that software features perform as intended and helps prevent defects that could impact usability and reliability (Leloudas, 2025).</p><br>
+
+            <p>Non-functional testing evaluates aspects of a system that are not directly related to specific functionalities but are essential for overall performance and user experience. This includes performance, reliability, usability, security, and compatibility testing. By addressing these attributes, non-functional testing ensures that the system performs efficiently and meets quality standards beyond basic functionality (Leloudas, 2025).</p>
+
+        </div>
+
         </div>
 
         <div class="entry">
@@ -147,8 +154,11 @@
           <div class="entry-num">2.3</div>
 
           <div class="entry-content">
-            <h3>Heading 2.3</h3>
-            <p>Here's where we'd cover the third method and tie the section together.</p>
+
+            <h3>Static Testing</h3>
+
+            <p>Static testing is performed without executing the code and focuses on identifying defects early in the development process. Techniques such as code reviews, walkthroughs, and inspections help detect issues in requirements, design, and implementation before they propagate further into the lifecycle. Although resource-intensive, static testing significantly reduces the cost and effort required for later defect resolution (Leloudas, 2025).</p>
+
           </div>
 
         </div>
@@ -160,8 +170,11 @@
       <aside class="side">
 
         <div class="author">
-          <div class="author-name">Author Name</div>
-          <div class="author-role muted">Short note on who wrote this section and what they contributed.</div>
+
+        <div class="author-name">Kate McElhaney</div>
+
+          <div class="author-role muted">Kate McElhaney completed the research and contributed the written analysis for this section on core testing methodologies.</div>
+
         </div>
 
         <div class="toc">
@@ -169,9 +182,13 @@
           <div class="toc-label muted">in this chapter</div>
 
           <ol>
-            <li>Heading 2.1</li>
-            <li>Heading 2.2</li>
-            <li>Heading 2.3</li>
+
+            <li>White-Box and Black-Box Testing 2.1</li>
+
+            <li>Functional and Non-Functional Testing 2.2</li>
+
+            <li>Static Testing 2.3</li>
+
           </ol>
 
         </div>
@@ -203,7 +220,9 @@
       <div class="chapter-index muted">§ 03</div>
 
       <h2>Advanced Methodologies</h2>
-      <p class="chapter-sub">Where testing becomes adversarial: fuzzing, penetration, and chaos.</p>
+
+      <p class="chapter-sub">Where testing builds upon the core techniques to provide a deeper analysis of code behavior.</p>
+
     </div>
 
 
@@ -217,8 +236,43 @@
           <div class="entry-num">3.1</div>
 
           <div class="entry-content">
-            <h3>Heading 3.1</h3>
-            <p>Here's where we'd expand on the first advanced topic.</p>
+
+            <h3>Path Testing 3.1</h3>
+
+            <p>Within white-box testing, path testing is used to ensure that all possible execution paths in a program are evaluated. The goal is to achieve comprehensive coverage by testing each potential route through the code. In Figure 1-1, path testing would require validating both possible outcomes: when the percentage is below 60% and when it is equal to or above 60%. </p>
+
+            <figure>
+
+  <figcaption><strong>Figure 1-1</strong><br>
+
+    Example Python function used to demonstrate path testing:
+
+  </figcaption>
+
+
+
+  <pre><code>
+
+def calculate_grade(scores):
+
+    total_points = sum(scores)
+
+    max_points = 1800
+
+    percentage = (total_points / max_points) * 100
+
+
+
+    if percentage &lt; 60:
+
+        return "FAIL"
+
+    return f"Percentage {percentage:.2f}%"
+
+  </code></pre>
+
+</figure>
+
           </div>
 
         </div>
@@ -228,8 +282,11 @@
           <div class="entry-num">3.2</div>
 
           <div class="entry-content">
-            <h3>Heading 3.2</h3>
-            <p>Here's where we'd expand on the second topic and give an example or two.</p>
+
+            <h3>Branch Testing 3.2</h3>
+
+            <p>Branch testing focuses on verifying that each decision point in the code executes correctly. This method is useful for identifying logic errors, although it can become impractical as the number of conditions increases. Similarly, statement testing ensures that each line of code is executed at least once, providing a baseline level of coverage but not guaranteeing detection of all logical issues (Leloudas, 2025).</p>
+
           </div>
 
         </div>
@@ -281,8 +338,11 @@
           <div class="entry-num">3.6</div>
 
           <div class="entry-content">
-            <h3>Heading 3.3</h3>
-            <p>Here's where we'd expand on the third topic and note any open questions.</p>
+
+            <h3>Pairwise Testing 3.6</h3>
+
+            <p>Pairwise testing ensures that all possible pairs of input parameter values are tested at least once. This method significantly reduces the number of test cases while maintaining high defect detection rates. However, generating optimal test combinations can involve NP-hard problems, meaning the process becomes computationally challenging as system complexity increases (Yahaya et al., 2025).  </p>
+
           </div>
 
         </div>
@@ -294,8 +354,11 @@
       <aside class="side">
 
         <div class="author">
-          <div class="author-name">Author Name</div>
-          <div class="author-role muted">Short note on who wrote this section and what they contributed.</div>
+
+          <div class="author-name">Kate McElhaney</div>
+
+          <div class="author-role muted">Kate McElhaney completed the research and contributed the written analysis for this section on advance testing methodologies..</div>
+
         </div>
 
         <div class="toc">
@@ -303,9 +366,21 @@
           <div class="toc-label muted">in this chapter</div>
 
           <ol>
-            <li>Heading 3.1</li>
-            <li>Heading 3.2</li>
-            <li>Heading 3.3</li>
+
+            <li>Path Testing 3.1</li>
+
+            <li>Branch Testing 3.2</li>
+
+            <li>Condition and Decision Testing 3.3</li>
+
+            <li>Loop Testing 3.4</li>
+
+            <li>Data Flow Testing 3.5</li>
+
+            <li>Pairwise Testing 3.6</li>
+
+
+
           </ol>
 
         </div>
