@@ -1,0 +1,680 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Implementing testing methodologies</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">CYBERSECURITY <span class="muted">/ Week 11 Project / Testing Methodologies</span></div>
+  <nav class="topnav">
+    <a href="#sdlc" class="active">Introduction &amp; SDLC</a>
+    <a href="#core">Core Testing Methods</a>
+    <a href="#advanced">Advanced Methodologies</a>
+    <a href="#tools">Tools &amp; Case Study</a>
+    <a href="#risks">Challenges, Conclusion &amp; Risks</a>
+    <a href="#references">References</a>
+  </nav>
+</header>
+
+<main class="sheet">
+
+  <section class="hero">
+    <div class="hero-left">
+      <div class="tag">abstract</div>
+      <h1>Implementing<br>Testing<br>Methodologies.</h1>
+      <p class="lede">
+        Modern organizations rely on complex software systems, making effective testing methodologies essential for reliability and performance. This project explores how testing is integrated throughout the Software Development Life Cycle (SDLC) and examines core methods such as white-box, black-box, functional, non-functional, and static testing. It also highlights advanced techniques and modern practices, including Agile, DevOps, and AI-driven testing. A real-world case study demonstrates the consequences of inadequate testing. Overall, the project emphasizes that continuous, well-structured testing is critical to developing secure, high-quality systems.
+      </p>
+    </div>
+
+    <aside class="hero-meta">
+      <dl>
+        <dt>Class</dt><dd>CIS 515-T302 &mdash; IT Infrastructure</dd>
+        <dt>Semester</dt><dd>Spring 2026</dd>
+        <dt>Contribution</dt><dd>4 contributors</dd>
+        <dt>Pages</dt><dd>X &mdash; Y min read</dd>
+        <dt>Revision</dt><dd>First Release &middot; v1.1.1</dd>
+      </dl>
+    </aside>
+  </section>
+
+  <hr class="rule">
+
+  <section id="sdlc" class="chapter">
+    <div class="chapter-head">
+      <div class="chapter-index muted">§ 01</div>
+      <h2>Introduction &amp; SDLC</h2>
+      <p class="chapter-sub">This project explores the implementation of testing methodologies within the Software Development Life Cycle (SDLC), highlighting how continuous testing, advanced techniques, and modern practices improve system reliability, security, and performance.</p>
+    </div>
+
+    <div class="chapter-body">
+      <article class="entries">
+
+        <div class="entry">
+          <div class="entry-num">1.1</div>
+          <div class="entry-content">
+            <h3>SDLC 1.1</h3>
+            <p>
+             The Software Development Life Cycle (SDLC) provides a structured framework for designing, developing, and maintaining software systems. It ensures that development processes are systematic, efficient, and aligned with organizational objectives. Although implementation may vary, the core phases of SDLC remain consistent across organizations (Alazzawi & Rahmatullah, 2023). 
+            </p>
+          </div>
+        </div>
+
+        <div class="entry">
+          <div class="entry-num">1.2</div>
+          <div class="entry-content">
+            <h3>Phases 1.2</h3>
+            <p>
+              The process begins with the <b>planning phase</b>, where project goals and feasibility are established. This is followed by the <b>analysis phase</b>, which defines system requirements in detail. The <b>design phase</b> translates these requirements into a technical blueprint, outlining system architecture and functionality. <br>
+              During the <b>implementation phase</b>, developers build the system based on design specifications. This phase is closely tied to testing, as defects must be identified and addressed early. Once testing confirms system functionality, the system moves to the <b>deployment phase</b>, where it is released to users. Finally, the <b>maintenance phase</b> ensures ongoing system performance through updates and improvements. 
+            </p>
+          </div>
+        </div>
+
+        <div class="entry">
+          <div class="entry-num">1.3</div>
+          <div class="entry-content">
+            <h3>Testing Benefits 1.3</h3>
+            <p>Effective testing contributes to:
+                <ul>
+                <li>Enhanced user satisfaction</li>
+                <li>Reduced development and maintenance costs</li>  
+                <li>Increased organizational competitiveness</li> 
+              </ul>
+            </p>
+          </div>
+        </div>
+
+      </article>
+
+      <aside class="side">
+        <div class="author">
+          <div class="author-name">Yoshar Galvan</div>
+          <div class="author-role muted">Yoshar Galvan completed the research and contributed the written analysis for this section.</div>
+        </div>
+        <div class="toc">
+          <div class="toc-label muted">in this chapter</div>
+          <ol>
+            <li>SDLC 1.1</li>
+            <li>Phases 1.2</li>
+            <li>Testing Benefits 1.3</li>
+          </ol>
+        </div>
+      </aside>
+    </div>
+
+    <div class="chapter-next">
+      <a href="#core">Core Testing Methods &rarr;</a>
+    </div>
+  </section>
+  <hr class="rule">
+
+
+  <section id="core" class="chapter">
+
+    <div class="chapter-head">
+
+      <div class="chapter-index muted">§ 02</div>
+
+      <h2>Core Testing Methods</h2>
+
+      <p class="chapter-sub">Outling the Five Core Methods</p>
+
+    </div>
+
+  <hr class="rule">
+
+      <div class="chapter-body">
+
+      <article class="entries">
+
+        <div class="entry">
+
+          <div class="entry-num">2.1</div>
+
+          <div class="entry-content">
+
+            <h3>White-Box and Black-Box Testing</h3>
+
+            <p>White-box testing, also known as structural or clear-box testing, focuses on the internal logic, structure, and code of an application. This method requires testers to have knowledge of the underlying codebase to design test cases that validate logic, ensure code quality, and detect vulnerabilities. White-box testing is particularly effective for identifying logic errors and ensuring structural integrity within the software (Leloudas, 2025).
+
+            </p><br>
+
+            <p>Black-box testing, in contrast, evaluates the external functionality of an application without examining its internal code. Testers focus on inputs and expected outputs to verify that the system behaves according to specifications. Common black-box techniques include equivalence partitioning, boundary value analysis, decision table testing, state transition testing, and exploratory testing. This approach complements white-box testing by validating user-facing functionality and system behavior (Leloudas, 2025; Megawati et al., 2023).</p>
+
+        </div>
+
+        </div>
+
+        <div class="entry">
+
+          <div class="entry-num">2.2</div>
+
+          <div class="entry-content">
+
+            <h3>Functional and Non-Functional Testing</h3>
+
+            <p>Functional testing assesses whether a system operates in accordance with specified requirements. It includes multiple levels of testing, such as unit, integration, system, and acceptance testing, each contributing to the validation of system functionality. Functional testing plays a key role in ensuring that software features perform as intended and helps prevent defects that could impact usability and reliability (Leloudas, 2025).</p><br>
+
+            <p>Non-functional testing evaluates aspects of a system that are not directly related to specific functionalities but are essential for overall performance and user experience. This includes performance, reliability, usability, security, and compatibility testing. By addressing these attributes, non-functional testing ensures that the system performs efficiently and meets quality standards beyond basic functionality (Leloudas, 2025).</p>
+
+        </div>
+
+        </div>
+
+        <div class="entry">
+
+          <div class="entry-num">2.3</div>
+
+          <div class="entry-content">
+
+            <h3>Static Testing</h3>
+
+            <p>Static testing is performed without executing the code and focuses on identifying defects early in the development process. Techniques such as code reviews, walkthroughs, and inspections help detect issues in requirements, design, and implementation before they propagate further into the lifecycle. Although resource-intensive, static testing significantly reduces the cost and effort required for later defect resolution (Leloudas, 2025).</p>
+
+          </div>
+
+        </div>
+
+      </article>
+
+
+
+      <aside class="side">
+
+        <div class="author">
+
+        <div class="author-name">Kate McElhaney</div>
+
+          <div class="author-role muted">Kate McElhaney completed the research and contributed the written analysis for this section on core testing methodologies.</div>
+
+        </div>
+
+        <div class="toc">
+
+          <div class="toc-label muted">in this chapter</div>
+
+          <ol>
+
+            <li>White-Box and Black-Box Testing 2.1</li>
+
+            <li>Functional and Non-Functional Testing 2.2</li>
+
+            <li>Static Testing 2.3</li>
+
+          </ol>
+
+        </div>
+
+      </aside>
+
+    </div>
+
+
+
+    <div class="chapter-next">
+
+      <a href="#advanced">Advanced Methodologies &rarr;</a>
+
+    </div>
+
+  </section>
+
+
+
+  <hr class="rule">
+
+
+
+  <section id="advanced" class="chapter">
+
+    <div class="chapter-head">
+
+      <div class="chapter-index muted">§ 03</div>
+
+      <h2>Advanced Methodologies</h2>
+
+      <p class="chapter-sub">Where testing builds upon the core techniques to provide a deeper analysis of code behavior.</p>
+
+    </div>
+
+
+
+    <div class="chapter-body">
+
+      <article class="entries">
+
+        <div class="entry">
+
+          <div class="entry-num">3.1</div>
+
+          <div class="entry-content">
+
+            <h3>Path Testing 3.1</h3>
+
+            <p>Within white-box testing, path testing is used to ensure that all possible execution paths in a program are evaluated. The goal is to achieve comprehensive coverage by testing each potential route through the code. In Figure 1-1, path testing would require validating both possible outcomes: when the percentage is below 60% and when it is equal to or above 60%. </p>
+
+            <figure>
+
+  <figcaption><strong>Figure 1-1</strong><br>
+
+    Example Python function used to demonstrate path testing:
+
+  </figcaption>
+
+
+
+  <pre><code>
+
+def calculate_grade(scores):
+
+    total_points = sum(scores)
+
+    max_points = 1800
+
+    percentage = (total_points / max_points) * 100
+
+
+
+    if percentage &lt; 60:
+
+        return "FAIL"
+
+    return f"Percentage {percentage:.2f}%"
+
+  </code></pre>
+
+</figure>
+
+          </div>
+
+        </div>
+
+        <div class="entry">
+
+          <div class="entry-num">3.2</div>
+
+          <div class="entry-content">
+
+            <h3>Branch Testing 3.2</h3>
+
+            <p>Branch testing focuses on verifying that each decision point in the code executes correctly. This method is useful for identifying logic errors, although it can become impractical as the number of conditions increases. Similarly, statement testing ensures that each line of code is executed at least once, providing a baseline level of coverage but not guaranteeing detection of all logical issues (Leloudas, 2025).</p>
+
+          </div>
+
+        </div>
+
+        <div class="entry">
+
+          <div class="entry-num">3.3</div>
+
+          <div class="entry-content">
+
+            <h3>Condition and Decision Testing 3.3</h3>
+
+            <p>Condition testing and decision testing evaluate logical conditions within control structures. These approaches are effective for identifying incorrect or incomplete logic but may introduce complexity as the number of conditions grows. Modified condition/decision testing (MC/DC) extends this concept by ensuring that each individual condition independently affects the outcome, making it particularly valuable in safety-critical systems (Leloudas, 2025).</p>
+
+          </div>
+
+        </div>
+
+        <div class="entry">
+
+          <div class="entry-num">3.4</div>
+
+          <div class="entry-content">
+
+            <h3>Loop Testing 3.4</h3>
+
+            <p>Loop testing examines the behavior of iterative structures, ensuring that loops execute correctly under various conditions, including boundary cases. Mutation testing introduces small changes to the code to evaluate whether existing test cases can detect faults. While highly effective, mutation testing can be computationally expensive, especially for large systems (Leloudas, 2025). </p>
+
+          </div>
+
+        </div>
+
+        <div class="entry">
+
+          <div class="entry-num">3.5</div>
+
+          <div class="entry-content">
+
+            <h3>Data Flow Testing 3.5</h3>
+
+            <p>Data flow testing analyzes how data moves through a program, focusing on the definition, usage, and lifecycle of variables. This technique helps identify issues such as improper data handling or uninitialized variables but may generate a large number of test cases due to the complexity of data interactions (Leloudas, 2025).  </p>
+
+          </div>
+
+        </div>
+
+                <div class="entry">
+
+          <div class="entry-num">3.6</div>
+
+          <div class="entry-content">
+
+            <h3>Pairwise Testing 3.6</h3>
+
+            <p>Pairwise testing ensures that all possible pairs of input parameter values are tested at least once. This method significantly reduces the number of test cases while maintaining high defect detection rates. However, generating optimal test combinations can involve NP-hard problems, meaning the process becomes computationally challenging as system complexity increases (Yahaya et al., 2025).  </p>
+
+          </div>
+
+        </div>
+
+      </article>
+
+
+
+      <aside class="side">
+
+        <div class="author">
+
+          <div class="author-name">Kate McElhaney</div>
+
+          <div class="author-role muted">Kate McElhaney completed the research and contributed the written analysis for this section on advance testing methodologies as well as editing the content for all sections.</div>
+
+        </div>
+
+        <div class="toc">
+
+          <div class="toc-label muted">in this chapter</div>
+
+          <ol>
+
+            <li>Path Testing 3.1</li>
+
+            <li>Branch Testing 3.2</li>
+
+            <li>Condition and Decision Testing 3.3</li>
+
+            <li>Loop Testing 3.4</li>
+
+            <li>Data Flow Testing 3.5</li>
+
+            <li>Pairwise Testing 3.6</li>
+
+
+
+          </ol>
+
+        </div>
+
+      </aside>
+
+    </div>
+
+
+      </article>
+
+
+
+      <aside class="side">
+
+
+
+
+
+      </aside>
+
+    </div>
+
+  <hr class="rule">
+
+  <section id="tools" class="chapter">
+    <div class="chapter-head">
+      <div class="chapter-index muted">§ 04</div>
+      <h2>Tools &amp; Case Study</h2>
+      <p class="chapter-sub">Grounding the methods in concrete tooling against a deliberately vulnerable target.</p>
+    </div>
+
+    <div class="chapter-body">
+      <article class="entries">
+        <div class="entry">
+          <div class="entry-num">4.1</div>
+          <div class="entry-content">
+            <h3>Testing 4.1</h3>
+            <p>Testing allows system administrators and developers alike to ensure that metric functionality is being met and maintained. This isn’t just necessary in the early parts of development; however, tools are used for testing throughout the entire life cycle of a system or piece of software. Not only is it used early on to ensure there are no early faults in development, but it is also used up until launch to continue to ensure the full suite of expected functionality is present, and is again used long after launch to continue to monitor for unexpected behaviours or outputs. 
+              <br><br>
+            Software testing is ever evolving. Currently, “software testing is deeply embedded in modern development practices, driven by Agile transformation, DevOps and continuous integration/continuous delivery (CI/CD) pipelines” (Susnjara & Smalley, 2025). 
+              <br><br>
+            These tools are vital to the success of modern software and have been integral to the modern era of software development. DevOps and CI/CD have worked together to cause a massive shift in the paradigm of software engineering and tooling for testing. Instead of monolithic unit tests, which attempt to simulate entire use cases at once (a still useful methodology), CI/CD allows “small chunks of new code [to be] merged into the code base at frequent intervals, and then automatically integrated, tested and prepared for deployment to the production environment” (Lindemulder & Kosinski, 2025).  </p>
+          </div>
+        </div>
+        <div class="entry">
+          <div class="entry-num">4.2</div>
+          <div class="entry-content">
+            <h3>Artificial Intelligence 4.2</h3>
+            <p>The next frontier of software testing will be through the lens of “Artificial Intelligence” (AI)- driven machine testing. What this looks like exactly varies between implementations as AI itself is varied in what it can do, but Baqar and Khanda (2024) point out that while, “conventional generation and validation practices struggle to match the speed, scale, and variability of modern delivery environments” it is likely that AI will be a “practical mechanism for improving coverage quality, feedback velocity, and reliability.” Garousi, et al. (2024) analysed the modern landscape of AI test tooling and identified 56 AI-powered testing tools from a variety of industry sources. These tools vary greatly in what they can do and how effective they are. The tools they reviewed had a wide range of AI integration, from minimal to fully AI-powered, and even theoretical ‘AI-Autonomous’ tools. 
+<br><br>
+            These tools, as varied as they are, seemed to show true promise, with many offering self-healing UI tests, result and failure analysis, code coverage analysis, unit tests, API integration, and more. Because of how modern AI works, it can interface more intimately with technology in ways that old command-line automation and unit tests couldn’t dream of. While AI as a whole is currently shrouded in a great deal of speculation, it appears that as far as testing methodologies go, there’s a massive amount of tooling on the market and it’s quickly becoming integral to the software development or at least testing landscape. </p>
+          </div>
+        </div>
+        <div class="entry">
+          <div class="entry-num">4.3</div>
+          <div class="entry-content">
+            <h3>Case Study-CrowdStrike  4.3</h3>
+            <p>Testing is undeniably necessary when working on a global scale, but what happens when something slips through the cracks? For cybersecurity firm CrowdStrike this quickly changed from hypothetical to reality in the summer of 2024 when an improperly vetted software update “caused Microsoft Windows operating systems to crash—resulting in potentially the largest IT outage in history” (GAO, 2024).  
+            <br><br>
+            Around the world, all of a sudden, computers stopped booting. In a blink, hospitals, airports, transportation services, and so much more were suddenly unable to perform their vital services to the people who relied on them.  
+            <br><br>
+            The U.S. Government Accountability Office (GAO, 2024) writes, “So far, what we know about the CrowdStrike crash is that it was caused by human error and not a cyberattack or malicious intent.” Which, in regard to testing, makes the case only the more interesting. Often, the easiest place to employ testing is in ensuring that human error is avoided. As hard as it is to predict tomorrow's cybercrimes, testing can at least aim to catch simple human error, but here it failed to do so. 
+              <br><br>
+            The vast cascade of consequences that this simple human error had is, in and of itself, a testament to the importance of thorough testing. Before any update or major change, it is vital that the code, systems, and environment are properly tested. 
+            <br><br>
+            However, while it can be hard to catch all errors even with the best testing suite. The omnipresence of this crash on release suggests a very fundamental breakdown in quality assurance and assessment. 
+            <br><br>
+            People very quickly learned about CrowdStrike as suddenly they couldn’t access their very important or very trivial digital activities, which for some could have been little more than an inconvenience, but in the modern era, when just about everything is connected to a computer, there were people who truly suffered from this simple oversight. It’s clear in looking at this case that any and every organisation should thoroughly test their software or cyber-systems before committing to any update or major change. </p>
+          </div>
+        </div>
+      </article>
+
+      <aside class="side">
+          <div class="author">
+          <div class="author-name">Elliot Alumbaugh</div>
+          <div class="author-role muted"> Elliot Alumbaugh completed the research and contributed the written analysis for this section on Tools & Case Study as well as completed completed the wire frame and site build.</div>
+        </div>
+                <div class="toc">
+
+          <div class="toc-label muted">in this chapter</div>
+
+          <ol>
+            <li>Testing 4.1</li>
+            <li>Artificial Intelligence 4.2</li>
+            <li>Case Study-CrowdStrike 4.3</li>
+          </ol>
+
+          </div>
+      </aside>
+    </div>
+
+    <div class="chapter-next">
+      <a href="#risks">Challenges, Conclusion &amp; Risks &rarr;</a>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <section id="risks" class="chapter">
+    <div class="chapter-head">
+      <div class="chapter-index muted">§ 05</div>
+      <h2>Challenges, Conclusion &amp; Risks</h2>
+      <p class="chapter-sub">Software testing is not merely a technical formality — it is a foundational pillar of responsible software development. As explored throughout this report, a comprehensive testing strategy draws on a broad spectrum of methodologies, from core approaches such as white-box, black-box, functional, and static testing, to more advanced techniques including mutation testing, data flow analysis, and pairwise testing. Each method contributes uniquely to identifying defects, validating functionality, and ensuring that software meets the expectations of its users and stakeholders (Leloudas, 2025).</p>
+    </div>
+
+    <div class="chapter-body">
+      <article class="entries">
+        <div class="entry">
+          <div class="entry-num">5.1</div>
+          <div class="entry-content">
+            <h3>Scalability Challenges 5.1</h3>
+            <p>Despite the clear importance of software testing, its implementation is fraught with significant challenges that organizations must navigate carefully. One of the most persistent is the sheer resource intensity of comprehensive testing. Advanced methodologies such as mutation testing and data flow testing, while highly effective, can be computationally expensive and time-consuming, particularly when applied to large, complex systems (Leloudas, 2025). For many organizations, especially smaller ones, dedicating the necessary time, budget, and expertise to thorough testing is not always feasible.  
+<br><br>
+            Scalability presents another considerable obstacle. As systems grow in size and complexity, the number of potential test cases can expand exponentially. Pairwise testing, for example, faces what are known as NP-hard combinatorial problems, meaning that generating optimal test combinations becomes increasingly difficult as system variables multiply (Yahaya et al., 2025). This creates a difficult balance between achieving adequate coverage and managing practical constraints.</p>
+          </div>
+        </div>
+        <div class="entry">
+          <div class="entry-num">5.2</div>
+          <div class="entry-content">
+            <h3>Human Error Challenge 5.2</h3>
+            <p>Human error is perhaps the most unpredictable challenge in software testing. As demonstrated by the 2024 CrowdStrike incident, even organizations operating at a global scale are not immune to oversights that can have devastating consequences. The U.S. Government Accountability Office confirmed that the outage, which disrupted hospitals, airports, and critical infrastructure worldwide, stemmed not from a cyberattack but from a failure in internal quality assurance processes (GAO, 2024). This highlights a sobering reality: testing frameworks are only as reliable as the people and processes that uphold them. </p>
+          </div>
+        </div>
+        <div class="entry">
+          <div class="entry-num">5.3</div>
+          <div class="entry-content">
+            <h3>Conclusion 5.3</h3>
+            <p>The evolution of testing tools has been equally significant. The rise of DevOps and CI/CD pipelines has fundamentally transformed how testing is integrated into the development lifecycle, enabling faster, more iterative, and more collaborative workflows (Lindemulder & Kosinski, 2025). Looking ahead, AI-powered testing tools represent a compelling next step, with the potential to dramatically improve coverage, speed, and defect detection in ways that traditional methods cannot match (Baqar & Khanda, 2024). However, realizing this potential will require careful implementation and a continued commitment to human oversight.  
+            <br><br>
+            The CrowdStrike incident of 2024 serves as a stark reminder of what is at stake when testing falls short. A single improperly vetted update disrupted critical services across the globe, affecting lives in ways both trivial and deeply serious (GAO, 2024). This case underscores a truth that applies to every organization, regardless of size or resources: thorough, systematic testing is not a luxury — it is a responsibility.  
+            <br><br> 
+            As software continues to become more deeply embedded in every aspect of modern life, the importance of rigorous testing will only grow. Organizations that invest in robust, adaptive testing strategies — combining proven methodologies, modern tooling, and a culture of quality assurance — will be best positioned to deliver reliable, secure, and high-performing software. Ultimately, the goal of testing extends beyond catching bugs; it is about building trust between technology and the people who depend on it.</p>
+          </div>
+        </div>
+      </article>
+
+      <aside class="side">
+        <div class="author">
+          <div class="author-name">Matt McCormick</div>
+          <div class="author-role muted">Matt McCormick completed the research and contributed the written analysis for this section.</div>
+        </div>
+        <div class="toc">
+          <div class="toc-label muted">in this chapter</div>
+          <ol>
+            <li>Scalability Challenges 5.1</li>
+            <li>Human Error Challenges 5.2</li>
+            <li>Conclusion 5.3</li>
+          </ol>
+        </div>
+      </aside>
+    </div>
+  </section>
+    <div class="chapter-next">
+      <a href="#references">References</a>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <section id="references" class="chapter">
+  <div class="chapter-head">
+    <div class="chapter-index muted">§ 06</div>
+    <h2>References</h2>
+    <p class="chapter-sub">Sources used throughout this project.</p>
+  </div>
+
+  <div class="chapter-body">
+
+        <div class="entry">
+          <div class="entry-num">6.1</div>
+          <div class="entry-content">
+
+      <ul>
+
+           <li>
+        Alazzawi, A., &amp; Rahmatullah, B. (2023). A comprehensive review of software development life cycle methodologies: Pros, cons, and future directions. 
+        <em>Iraqi Journal for Computer Science and Mathematics, 4</em>(4), 173–190. 
+        <a href="https://doi.org/10.52866/ijcsm.2023.04.04.014" target="_blank">https://doi.org/10.52866/ijcsm.2023.04.04.014</a>
+      </li>
+
+      <li>
+        Atlassian. (2019). <em>Software testing for continuous delivery</em>. 
+        <a href="https://www.atlassian.com/continuous-delivery/software-testing" target="_blank">https://www.atlassian.com/continuous-delivery/software-testing</a>
+      </li>
+
+      <li>
+        Baqar, M., &amp; Khanda, R. (2024). <em>The future of software testing: AI-powered test case generation and validation</em> (arXiv:2409.05808). arXiv. 
+        <a href="https://doi.org/10.48550/arXiv.2409.05808" target="_blank">https://doi.org/10.48550/arXiv.2409.05808</a>
+      </li>
+
+      <li>
+        Eisty, N. U., Kanewala, U., &amp; Carver, J. C. (2025). Testing research software: An in-depth survey of practices, methods, and tools. 
+        <em>Empirical Software Engineering, 30</em>(3), Article 81. 
+        <a href="https://doi.org/10.48550/arXiv.2501.17739" target="_blank">https://doi.org/10.48550/arXiv.2501.17739</a>
+      </li>
+
+      <li>
+        Garousi, V., Joy, N., Jafarov, Z., Keleş, A. B., Değirmenci, S., Özdemir, E., &amp; Zarringhalami, R. (2024). 
+        <em>AI-powered software testing tools: A systematic review and empirical assessment of their features and limitations</em> (arXiv:2409.00411). arXiv. 
+        <a href="https://doi.org/10.48550/arXiv.2409.00411" target="_blank">https://doi.org/10.48550/arXiv.2409.00411</a>
+      </li>
+
+      <li>
+        Harness Team. (2024, August 2). <em>The seven phases of the software development life cycle</em>. 
+        <a href="https://www.harness.io/blog/software-development-life-cycle-phases" target="_blank">https://www.harness.io/blog/software-development-life-cycle-phases</a>
+      </li>
+
+      <li>
+        Heusser, M., &amp; Larsen, M. (2023). <em>Software testing strategies: A testing guide for the 2020s</em>. Packt Publishing.
+      </li>
+
+      <li>
+        Leloudas, P. (2025). <em>Software testing strategies: Accelerating software delivery with continuous testing and integration</em>. BPB Publications.
+      </li>
+
+      <li>
+        IBM. (2025, July 9). <em>What is software testing?</em> 
+        <a href="https://www.ibm.com/think/topics/software-testing" target="_blank">https://www.ibm.com/think/topics/software-testing</a>
+      </li>
+
+      <li>
+        IBM. (2026, March 13). <em>What is DevOps?</em> 
+        <a href="https://www.ibm.com/think/topics/devops" target="_blank">https://www.ibm.com/think/topics/devops</a>
+      </li>
+
+      <li>
+        Megawati, C., Miwa, N., &amp; Palevi, B. (2023). Black box testing of the “hybrid engine” application using boundary value analysis technique. 
+        <em>SinkrOn, 7</em>(2), 923–938.
+      </li>
+
+      <li>
+        U.S. Government Accountability Office. (2024, July 30). 
+        <em>CrowdStrike chaos highlights key cyber vulnerabilities with software updates</em>. 
+        <a href="https://www.gao.gov/blog/crowdstrike-chaos-highlights-key-cyber-vulnerabilities-software-updates" target="_blank">
+          https://www.gao.gov/blog/crowdstrike-chaos-highlights-key-cyber-vulnerabilities-software-updates
+        </a>
+      </li>
+
+      <li>
+        Yahaya, M. S., Hashim, A. S. B., Balogun, A. O., Muazu, A. A., Usman, F. S., Aliyu, D. A., &amp; Muhammad, A. U. (2025). 
+        Exploration and exploitation mechanism in pairwise test case generation: A systematic literature review. 
+        <em>IEEE Access, 13</em>, 82342–82377. 
+        <a href="https://doi.org/10.1109/access.2025.3566163" target="_blank">https://doi.org/10.1109/access.2025.3566163</a>
+      </ul>
+      </div>
+      </div>
+    </article>
+
+    <aside class="side">
+      <div class="author">
+        <div class="author-name">Group Contribution</div>
+        <div class="author-role muted">
+          Compiled and formatted collaboratively by the project team.
+        </div>
+      </div>
+
+      <div class="toc">
+        <div class="toc-label muted">in this chapter</div>
+        <ol>
+          <li>Academic Journals</li>
+          <li>Industry Sources</li>
+          <li>Books &amp; Publications</li>
+        </ol>
+      </div>
+    </aside>
+
+  </div>
+  </section>
+
+</main>
+
+<footer class="footbar">
+  <div class="foot-left muted">Implementing &middot; Testing Methodologies</div>
+  <div class="foot-center muted">index &middot; notes &middot; press &middot; legal</div>
+  <div class="foot-right muted">CIS515-T302:  IT Infrastructure  &middot; Spring &middot; v1.1.1</div>
+</footer>
+
+</body>
+</html>
